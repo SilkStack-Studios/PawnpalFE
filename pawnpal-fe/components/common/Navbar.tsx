@@ -1,5 +1,13 @@
+"use client";
 import { Button } from "../ui/button";
 import Logo from "./Logo";
+import { WaitlistDialog } from "./WaitlistDialog";
+import {
+  Drawer,
+  DrawerContent,
+  DrawerTrigger,
+  DrawerClose,
+} from "../ui/drawer";
 
 // To-do: When Other Pages Are Ready Change <a> to <Link>
 // To-do: Remove shadow-2xs from nav, it's only there to mark where nav
@@ -20,10 +28,50 @@ const Navbar = () => {
             About
           </a>
         </div>
-        <i className="hamburger-icon w-6 h-6 text-black min-md:hidden!" />
+        <Drawer direction="right">
+          <DrawerTrigger asChild>
+            <button
+              className="hamburger-icon w-6 h-6 text-black min-md:hidden!"
+              aria-label="Open menu"
+            />
+          </DrawerTrigger>
+          <DrawerContent className="w-[88vw] max-w-[360px] h-full p-8 sm:p-10 rounded-none rounded-l-2xl">
+            <div className="flex flex-col gap-10 text-left h-full">
+              <div className="flex justify-end">
+                <DrawerClose aria-label="Close menu" className="text-[#1F2937] hover:text-[#111827]">
+                  ✕
+                </DrawerClose>
+              </div>
+
+              <div className="flex flex-col gap-8 text-[#1F2937]">
+                <a className="text-[32px] font-semibold leading-none">Home</a>
+                <a className="text-[32px] font-semibold leading-none">Resource</a>
+                <a className="text-[32px] font-semibold leading-none">About</a>
+              </div>
+
+              <div className="border-t border-[#E5E7EB]" />
+
+              <WaitlistDialog
+                trigger={
+                  <Button className="w-full h-[72px] text-[28px] font-semibold bg-[#045A88] hover:bg-[#045A88]/90 text-white rounded-[20px] whitespace-nowrap">
+                    Join Waitlist
+                    <i className="arrow_right_up size-[20px] shrink-0" />
+                  </Button>
+                }
+              />
+            </div>
+          </DrawerContent>
+        </Drawer>
       </div>
 
-      <Button className="px-4 h-9 text-sm font-medium max-md:hidden">Join Waitlist</Button>
+      <WaitlistDialog
+        trigger={
+          <Button className="px-4 h-9 text-sm font-medium max-md:hidden whitespace-nowrap">
+            Join Waitlist
+            <i className="arrow_right_up size-[14px] shrink-0" />
+          </Button>
+        }
+      />
     </nav>
   );
 };

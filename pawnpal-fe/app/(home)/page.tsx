@@ -23,7 +23,9 @@ import rightArrowCurved from "@/public/images/right-arrow-curved.png";
 import rightArrowCurvedInverted from "@/public/images/right-arrow-curved-invert.png";
 import downArrowCurved from "@/public/images/down-arrow-curved.png";
 import downArrowCurvedInverted from "@/public/images/down-arrow-curved-inverted.png";
+import { WaitlistDialog } from "@/components/common/WaitlistDialog";
 
+// to-do: remove all placeholder images and replace with actual images  
 export default function Home() {
   return (
     <div className="w-full h-full flex flex-col">
@@ -86,10 +88,14 @@ export default function Home() {
           </div>
 
           {/* Join Waitlist Button */}
-          <Button className="px-6 h-11 max-sm:h-[39px] mt-8 max-sm:mt-5 text-base max-sm:text-sm font-medium bg-[#045A88] hover:bg-[#045A88]/90 text-white rounded-md">
-            Join Waitlist
-            <i className="arrow_right_up size-[18px] shrink-0" />
-          </Button>
+          <WaitlistDialog
+            trigger={
+              <Button className="px-6 h-11 max-sm:h-[39px] mt-8 max-sm:mt-5 text-base max-sm:text-sm font-medium bg-[#045A88] hover:bg-[#045A88]/90 text-white rounded-md whitespace-nowrap">
+                Join Waitlist
+                <i className="arrow_right_up size-[18px] shrink-0" />
+              </Button>
+            }
+          />
         </div>
 
         {/* Big image of exchange of shoe for money - Placeholder */}
@@ -513,10 +519,14 @@ export default function Home() {
             <p className="text-[15px]/[32px] max-sm:text-[8px]/[12px] max-sm:tracking-normal text-[#FAFAFA99] tracking-[0.2px]">
               Pawnpal helps you connect, negotiate, and trade safely
             </p>
-            <Button className="bg-white text-[#000000] hover:bg-white/90 px-5 max-sm:px-[5px] h-12 max-sm:h-[18.13px] text-base max-sm:text-[6.4px] font-medium rounded-md max-sm:rounded-[3.55px]">
-              Join Waitlist
-              <i className="arrow_right_up w-6 h-5 max-sm:size-[7.47px] shrink-0" />
-            </Button>
+            <WaitlistDialog
+              trigger={
+                <Button className="bg-white text-[#000000] hover:bg-white/90 px-5 max-sm:px-[5px] h-12 max-sm:h-[18.13px] text-base max-sm:text-[6.4px] font-medium rounded-md max-sm:rounded-[3.55px] whitespace-nowrap">
+                  Join Waitlist
+                  <i className="arrow_right_up w-6 h-5 max-sm:size-[7.47px] shrink-0" />
+                </Button>
+              }
+            />
           </div>
         </div>
       </div>
