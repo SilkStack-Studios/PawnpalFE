@@ -35,6 +35,7 @@ export function WaitlistDialog({ trigger, className }: WaitlistDialogProps) {
     <Dialog>
       <DialogTrigger asChild>{trigger}</DialogTrigger>
       <DialogContent
+        showCloseButton={false}
         className={cn(
           "sm:max-w-[570px] w-[calc(100%-32px)] px-6 py-8 rounded-2xl",
           className
@@ -59,12 +60,14 @@ export function WaitlistDialog({ trigger, className }: WaitlistDialogProps) {
                 to know when we go live.
               </DialogDescription>
             </DialogHeader>
-            <Button
-              asChild
-              className="w-full h-[56px] text-lg font-semibold bg-[#045A88] hover:bg-[#045A88]/90 text-white rounded-md"
-            >
-              <Link href="/">Return to homepage</Link>
-            </Button>
+            <DialogClose asChild>
+              <Button
+                asChild
+                className="w-full h-[56px] text-lg font-semibold bg-[#045A88] hover:bg-[#045A88]/90 text-white rounded-md"
+              >
+                <Link href="/">Return to homepage</Link>
+              </Button>
+            </DialogClose>
           </div>
         ) : (
           <>

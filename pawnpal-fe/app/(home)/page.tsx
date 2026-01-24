@@ -32,7 +32,7 @@ export default function Home() {
       {/* first view (landing view) */}
       <div className="w-full flex flex-col items-center gap-[60px] max-sm:gap-7 px-28 max-sm:px-6 py-20 max-sm:py-12">
         <div className="w-full flex flex-col items-center">
-          {/* Avatars and Join Text */}
+          {/* Avatars and Join Text
           <div className="flex items-center gap-3">
             <div className="flex -space-x-4">
               <Avatar className="w-8 h-8 border-2 border-white">
@@ -70,7 +70,7 @@ export default function Home() {
             >
               Join 25,000+ Happy Traders
             </p>
-          </div>
+          </div> */}
 
           <div className="flex flex-col items-center gap-6 max-sm:gap-3 mt-5 max-sm:mt-3">
             {/* Main Heading */}
@@ -135,36 +135,32 @@ export default function Home() {
         </div>
 
         {/* Trusted And Partnered By */}
-        <div className="w-full flex flex-col items-center gap-6 max-sm:gap-2">
+        {/* <div className="w-full flex flex-col items-center gap-6 max-sm:gap-2">
           <p className="text-base/[19.2px] max-sm:text-[8px]/[7.04px] text-[#00000080] font-medium text-center">
             Trusted And Partnered By
           </p>
           <div className="w-full flex sm:flex-wrap max-sm:flex-row items-center justify-center gap-[52px] max-sm:gap-[19px]">
-            {/* JIGGLE Logo */}
             <i
               className="jiggle_logo w-[184px] h-12 max-sm:w-[67.45px] max-sm:h-[17.6px]"
               aria-hidden
             />
 
-            {/* Wishelp Logo */}
             <i
               className="wishelp_logo w-[184px] h-12 max-sm:w-[67.45px] max-sm:h-[17.6px]"
               aria-hidden
             />
 
-            {/* resecurb Logo */}
             <i
               className="resecurb_logo w-[184px] h-12 max-sm:w-[67.45px] max-sm:h-[17.6px]"
               aria-hidden
             />
 
-            {/* WELYTICS Logo */}
             <i
               className="welytics_logo w-[184px] h-12 max-sm:w-[67.45px] max-sm:h-[17.6px]"
               aria-hidden
             />
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* A smarter way to swap, sell, and Trade */}
